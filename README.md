@@ -1,8 +1,8 @@
-# soron
+# mupal
 
-soron is a small Python tool for json stats on log files: it reads input, reports what it finds, and exits with a clear status code.
+mupal, the lapacop release, is a compact log utility for json stats, written in Python.
 
-soron: compact log utility for json stats (python)
+mupal: compact log utility for json stats (python)
 
 
 ## Documentation
@@ -17,7 +17,7 @@ soron: compact log utility for json stats (python)
 ## Usage
 
 ```sh
-python -m soron input.log
+python -m mupal input.log
 ```
 
 Or from code:
@@ -88,11 +88,11 @@ ANSI colour codes end up in files when a TTY is detected wrongly. Trace IDs may 
 ## Example report
 
 ```
-soron: line 1: fix - ANSI colour codes end up in files when a TTY is detected wro
-soron: line 2: warn - trace IDs may be hex, UUIDs or base64 depending on the trace
-soron: line 3: warn - time zones are often implied rather than written
-soron: line 4: ok - log rotation can split one event across two files
-soron: line 5: fix - multi-line stack traces break line-oriented tools
+mupal: line 1: fix - ANSI colour codes end up in files when a TTY is detected wro
+mupal: line 2: warn - trace IDs may be hex, UUIDs or base64 depending on the trace
+mupal: line 3: warn - time zones are often implied rather than written
+mupal: line 4: ok - log rotation can split one event across two files
+mupal: line 5: fix - multi-line stack traces break line-oriented tools
 ```
 
 ## Testing
